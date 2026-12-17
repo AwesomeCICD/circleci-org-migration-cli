@@ -57,7 +57,7 @@ OUTPUT   := bin/$(BINARY)
 
 # Pinned tool versions (kept in sync with .circleci/config.yml).
 # renovate: datasource=github-releases depName=golangci/golangci-lint
-GOLANGCI_VERSION := v2.15.0
+GOLANGCI_VERSION := v2.16.0
 # renovate: datasource=github-releases depName=securego/gosec
 GOSEC_VERSION    := v2.30.0
 # renovate: datasource=github-releases depName=gitleaks/gitleaks
